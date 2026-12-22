@@ -11,7 +11,20 @@
 <section class="hero"><span class="pill">✦ SIMPLE. FAST. USEFUL.</span><h1>Everyday tasks,<br><span>made easier.</span></h1><p>Free online tools to calculate, convert, format and create. No complicated setup — just open a tool and get things done.</p><div class="search"><input id="search" placeholder="Search 22 free tools..." aria-label="Search tools"><button class="btn" onclick="filterTools()">Search</button></div></section>
 <main class="wrap" id="tools"><div class="sectionhead"><div><h2>Explore all tools</h2><p>Useful tools for work, study and everyday life.</p></div><span class="hint">Free to use · Works in your browser</span></div><div class="grid" id="grid"></div></main>
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="panel"><div class="paneltop"><h2 id="toolTitle">Tool</h2><button class="close" onclick="closeTool()" aria-label="Close">×</button></div><div id="toolBody"></div></div></div>
-<footer><b>QuickTools</b><p>Small tools. Big time savings.</p><span class="hint">Your files and inputs stay in your browser for these tools.</span></footer>
+
+<footer>
+  <b>QuickTools</b>
+  <p>Small tools. Big time savings.</p>
+  <span class="hint">
+    Most tools process your inputs directly in your browser.
+    The QR Code Maker uses an external service to generate QR codes.
+  </span>
+  <p>
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="contact.html">Contact Us</a>
+  </p>
+</footer>
+
 <script>
 const tools=[
 ['Word Counter','📝','Count words, characters and sentences.','word'],['Character Counter','🔤','Count characters with or without spaces.','chars'],['Case Converter','🔠','Change text to upper, lower or title case.','case'],['Remove Extra Spaces','🧹','Clean up unwanted spaces in text.','spaces'],['Text Reverser','↩️','Reverse text instantly.','reverse'],['URL Encoder / Decoder','🔗','Encode or decode URL text.','url'],['Base64 Encoder / Decoder','🔐','Convert text to and from Base64.','base64'],['Password Generator','🔑','Generate a random strong password.','password'],['QR Code Maker','▦','Create a QR code from text or a link.','qr'],['Percentage Calculator','％','Calculate a percentage of any number.','percent'],['Discount Calculator','🏷️','Find sale price after a discount.','discount'],['GST Calculator','₹','Calculate GST-inclusive or exclusive amounts.','gst'],['Age Calculator','🎂','Calculate age from date of birth.','age'],['BMI Calculator','⚖️','Estimate body mass index.','bmi'],['Loan EMI Calculator','🏦','Estimate monthly loan repayments.','emi'],['Tip Calculator','🍽️','Calculate a tip and split the bill.','tip'],['Unit Converter','📏','Convert common length, weight and temperature units.','units'],['Time Converter','⏱️','Convert hours, minutes and seconds.','time'],['JSON Formatter','{}','Format and validate JSON data.','json'],['HTML Escape Tool','</>','Escape special HTML characters.','html'],['Color Picker','🎨','Preview a color and copy its HEX code.','color'],['Random Number Generator','🎲','Generate a random number in a range.','random']
