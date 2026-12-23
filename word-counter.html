@@ -1,0 +1,78 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free online word counter. Count words, characters, characters without spaces and sentences instantly with QuickTools.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://quicktools-owner.github.io/quicktools/word-counter.html">
+<meta name="theme-color" content="#7138d8">
+<title>Free Word Counter Online | QuickTools</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6fc;color:#211a32;font:16px/1.6 Arial,sans-serif;padding:20px}
+header,main,footer{max-width:750px;margin:auto}
+header{padding:15px 0}
+a{color:#7138d8}
+h1{font-size:32px}
+.card{background:white;padding:24px;border-radius:16px;border:1px solid #e9e3f2}
+textarea{width:100%;height:220px;padding:14px;border:1px solid #ddd;border-radius:10px;font:16px Arial;resize:vertical}
+button{background:#7138d8;color:white;border:0;padding:12px 20px;border-radius:9px;margin-top:12px;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.stat{background:#f3edff;padding:15px;border-radius:10px}
+.stat strong{display:block;font-size:25px;color:#7138d8}
+footer{margin-top:30px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+<a href="index.html">← Back to QuickTools</a>
+</header>
+
+<main>
+<h1>Free Online Word Counter</h1>
+<p>Count words, characters and sentences instantly. This free word counter is useful for students, writers, bloggers and professionals.</p>
+
+<div class="card">
+<h2>Enter Your Text</h2>
+<textarea id="txt" placeholder="Type or paste your text here..." oninput="count()"></textarea>
+
+<div class="stats">
+<div class="stat">Words<strong id="words">0</strong></div>
+<div class="stat">Characters<strong id="chars">0</strong></div>
+<div class="stat">Without spaces<strong id="nospace">0</strong></div>
+<div class="stat">Sentences<strong id="sentences">0</strong></div>
+</div>
+
+<button onclick="document.getElementById('txt').value='';count()">Clear Text</button>
+</div>
+
+<section>
+<h2>What is a Word Counter?</h2>
+<p>A word counter is an online tool that counts the number of words in a text. It also helps you check character and sentence counts.</p>
+
+<h2>Who can use this tool?</h2>
+<p>Students can use it for assignments, writers can check article length, and professionals can prepare documents within word limits.</p>
+</section>
+</main>
+
+<footer>
+<p>QuickTools — Small tools. Big time savings.</p>
+<a href="index.html">Home</a> |
+<a href="privacy.html">Privacy Policy</a> |
+<a href="terms.html">Terms & Conditions</a>
+</footer>
+
+<script>
+function count(){
+const s=document.getElementById('txt').value;
+document.getElementById('words').textContent=s.trim()?s.trim().split(/\s+/).length:0;
+document.getElementById('chars').textContent=s.length;
+document.getElementById('nospace').textContent=s.replace(/\s/g,'').length;
+document.getElementById('sentences').textContent=(s.match(/[.!?]+/g)||[]).length;
+}
+</script>
+</body>
+</html>
