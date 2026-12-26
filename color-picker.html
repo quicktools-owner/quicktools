@@ -11,5 +11,5 @@
 <script>
 function v(id){return document.getElementById(id).value}
 function show(message){const r=document.getElementById("result");r.style.display="block";r.textContent=message}
-function runTool(){const c=v("color");document.getElementById("swatch").style.backgroundColor=c;show("HEX color: "+c.toUpperCase());}
+function updateColor(){const c=v("color");document.getElementById("swatch").style.backgroundColor=c;document.getElementById("result").style.display="block";document.getElementById("result").textContent="HEX color: "+c.toUpperCase();}function runTool(){updateColor()}document.getElementById("color").addEventListener("input",updateColor);
 </script></body></html>
