@@ -11,5 +11,5 @@
 <script>
 function val(id){return document.getElementById(id).value}
 function show(s){let r=document.getElementById("result");r.style.display="block";r.textContent=s}
-function runTool(){let p=Number(val("a")),d=Number(val("b"));show("You save: "+(p*d/100).toFixed(2)+"\nSale price: "+(p-p*d/100).toFixed(2));}
+function runTool(){let p=Number(val("a")),d=Number(val("b"));if(!Number.isFinite(p)||!Number.isFinite(d)||p<0||d<0||d>100)return show("Enter a non-negative price and a discount from 0% to 100%.");show("You save: "+(p*d/100).toFixed(2)+"\nSale price: "+(p-p*d/100).toFixed(2));}
 </script></body></html>
