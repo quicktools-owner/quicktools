@@ -1,7 +1,28 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://quicktools-owner.github.io/quicktools/</loc></url>
   <url><loc>https://quicktools-owner.github.io/quicktools/word-counter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/character-counter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/case-converter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/remove-extra-spaces.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/text-reverser.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/url-encoder-decoder.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/base64-encoder-decoder.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/password-generator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/qr-code-maker.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/percentage-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/discount-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/gst-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/age-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/bmi-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/loan-emi-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/tip-calculator.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/unit-converter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/time-converter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/json-formatter.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/html-escape-tool.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/color-picker.html</loc></url>
+  <url><loc>https://quicktools-owner.github.io/quicktools/random-number-generator.html</loc></url>
   <url><loc>https://quicktools-owner.github.io/quicktools/about.html</loc></url>
   <url><loc>https://quicktools-owner.github.io/quicktools/privacy.html</loc></url>
   <url><loc>https://quicktools-owner.github.io/quicktools/contact.html</loc></url>
