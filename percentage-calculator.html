@@ -11,5 +11,5 @@
 <script>
 function val(id){return document.getElementById(id).value}
 function show(s){let r=document.getElementById("result");r.style.display="block";r.textContent=s}
-function runTool(){show((Number(val("a"))*Number(val("b"))/100).toFixed(2));}
+function runTool(){const p=Number(val("a")),n=Number(val("b"));if(!Number.isFinite(p)||!Number.isFinite(n))return show("Enter valid percentage and number values.");show((p*n/100).toFixed(2));}
 </script></body></html>
