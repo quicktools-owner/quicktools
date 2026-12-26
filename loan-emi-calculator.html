@@ -7,7 +7,22 @@
 </style></head><body><header><a href="index.html">← QuickTools Home</a></header><main>
 <section class="card"><span class="tag">FREE ONLINE TOOL</span><h1>Loan EMI Calculator</h1><p>Estimate monthly loan EMI, total repayment and interest for a fixed-rate loan.</p></section>
 <section class="card" aria-label="Loan EMI Calculator tool"><label for="principal">Loan amount (₹)</label><input id="principal" type="number" min="1" value="500000"><label for="rate">Annual interest rate (%)</label><input id="rate" type="number" min="0" step="0.01" value="9"><label for="years">Loan tenure (years)</label><input id="years" type="number" min="0.1" step="0.1" value="5"><button type="button" onclick="runTool()"> Calculate </button><div id="result" role="status" aria-live="polite"></div><p class="note">Illustrative estimate only. Check your lender's official repayment schedule and fees.</p></section>
-<article class="card content"><h2>About this loan emi calculator</h2><p>This calculator estimates equal monthly instalments for a loan with a fixed annual interest rate and monthly compounding. Actual lender schedules may differ because of fees, rounding, rate changes or loan-specific terms.</p><h2>How to use this tool</h2><ol><li>Enter your values or select an option above.</li><li>Press the action button to process your input.</li><li>Review the result displayed below the tool.</li></ol><h2>Is QuickTools free?</h2><p>Yes. This tool is free to use in your browser and does not require an account. Your inputs are processed locally in your browser.</p><h2>Explore more tools</h2><p>Visit the <a href="index.html">QuickTools homepage</a> to discover more free online tools.</p></article></main><footer>QuickTools · Small tools. Big time savings.<p><a href="about.html">About Us</a> · <a href="privacy.html">Privacy Policy</a> · <a href="contact.html">Contact Us</a> · <a href="terms.html">Terms &amp; Conditions</a></p></footer>
+<article class="card content">
+<h2>What is a loan EMI?</h2>
+<p>EMI means Equated Monthly Instalment. It is the monthly payment made towards repaying a loan over an agreed period. This calculator estimates the monthly instalment, total repayment and total interest using a fixed annual interest rate.</p>
+<h2>How is EMI calculated?</h2>
+<p><strong>EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</strong></p>
+<p>P is the loan principal, r is the monthly interest rate (annual rate divided by 12 and 100), and n is the total number of monthly instalments. For a zero-interest loan, the principal is divided equally across the instalments.</p>
+<h2>How to use this EMI calculator</h2>
+<ol><li>Enter the loan amount.</li><li>Enter the annual interest rate as a percentage.</li><li>Enter the loan tenure in years.</li><li>Select Calculate to view the estimated EMI, total repayment and total interest.</li></ol>
+<h2>Example</h2>
+<p>For a loan of ₹1,00,000 at 12% annual interest over 2 years, the estimated EMI is approximately ₹4,707.35. Your lender's exact schedule may differ.</p>
+<h2>Frequently asked questions</h2>
+<h3>Does a longer tenure reduce the EMI?</h3><p>Usually, a longer tenure lowers the monthly instalment but can increase the total interest paid.</p>
+<h3>Are processing fees included?</h3><p>No. This estimate covers principal and interest only. Fees, insurance, rate changes and lender-specific rules can affect actual repayments.</p>
+<h3>Is this calculator free?</h3><p>Yes. It is free to use in your browser without an account.</p>
+<p>Use this estimate for planning and confirm the full repayment schedule with your lender before borrowing. Explore the <a href="percentage-calculator.html">Percentage Calculator</a> or visit the <a href="index.html">QuickTools homepage</a>.</p>
+</article></main><footer>QuickTools · Small tools. Big time savings.<p><a href="about.html">About Us</a> · <a href="privacy.html">Privacy Policy</a> · <a href="contact.html">Contact Us</a> · <a href="terms.html">Terms &amp; Conditions</a></p></footer>
 <script>
 function v(id){return document.getElementById(id).value}
 function show(message){const r=document.getElementById("result");r.style.display="block";r.textContent=message}
