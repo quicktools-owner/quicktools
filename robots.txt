@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quicktools-owner.github.io/quicktools/sitemap.xml
+Sitemap: https://quicktools-ely.pages.dev/sitemap.xml
